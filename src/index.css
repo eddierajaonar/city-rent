@@ -1,0 +1,73 @@
+@import url('https://fonts.googleapis.com/css2?family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+@import "tailwindcss";
+@plugin "daisyui";
+
+@theme {
+  --color-mygreen: #16A34A;
+  --color-noir: #262637;
+}
+
+.btn-mygreen {
+  background-color: #16A34A;
+  color: white;
+  border-color: #16A34A;
+}
+
+.btn-mygreen:hover {
+  background-color: #15803d;
+  border-color: #15803d;
+}
+
+.ribbon {
+  position: absolute;
+  top: 20px;
+  left: -35px;
+  width: 150px;
+  background-color: #dc2626;
+  transform: rotate(-45deg);
+  text-align: center;
+  z-index: 10;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+}
+
+.ribbon span {
+  color: white;
+  font-weight: bold;
+  font-size: 14px;
+  padding: 8px 0;
+  display: block;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.lobster-two-regular {
+  font-family: "Lobster Two", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.lobster-two-bold {
+  font-family: "Lobster Two", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.lobster-two-regular-italic {
+  font-family: "Lobster Two", sans-serif;
+  font-weight: 400;
+  font-style: italic;
+}
+
+.lobster-two-bold-italic {
+  font-family: "Lobster Two", sans-serif;
+  font-weight: 700;
+  font-style: italic;
+}
+
+.p {
+  font-family: "Lobster Two", sans-serif;
+  font-style: normal;
+}
+
+
