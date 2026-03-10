@@ -1,5 +1,7 @@
 # Location Saisonnière
 
+![Demo](public/images/index.gif)
+
 Une application web moderne de location saisonnière permettant de rechercher et filtrer des propriétés disponibles.
 
 ## 🚀 Fonctionnalités

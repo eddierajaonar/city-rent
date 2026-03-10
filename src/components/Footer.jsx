@@ -33,7 +33,7 @@ const Footer = () => {
       </div>
 
       <div className="mt-2">
-        Opening hours: Monday to Friday, {openingHour}am to {closingHour}pm.
+        Heure d'ouverture: Lundi à vendredi: de {openingHour}h à {closingHour}h.
       </div>
     </>
   );
